@@ -1,7 +1,7 @@
 //ბარათი სტუდენტის პროფილისათვის
 const apperName = ("მარიამი");
 let age = 27;
-const cityName = ("Tbilisi")
+const cityName = ("თბილისი")
 let sessionsDone = 3;
 let score = 51;
 const isStudent = (true);
